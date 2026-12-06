@@ -129,3 +129,7 @@ Zihninizi bu felsefeye hizalamak için kendinize şu soruları sorun:
 ---
 
 *Not: Bu çalışma, "Ustalık" yolculuğunda olan bir zihnin kendi notlarından derlenmiş olup, tüm "arayıcılar" için açık kaynak olarak sunulmuştur.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
